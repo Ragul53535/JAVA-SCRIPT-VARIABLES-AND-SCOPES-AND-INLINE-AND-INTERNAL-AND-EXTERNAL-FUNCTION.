@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <H1>WELCOME TO JAVASCRIPT</H1>
+    <BUTTON onclick="alert('INLINE JS CALLED!')">INLINE JS</BUTTON>
+
+    <button type = "button" onclick="myfunction1()">EXTERNAL JS1</button>
+    <script src="SCRIPT.JS"></script>
+
+    <button type = "button" onclick="myfunction2()">EXTERNAL JS2</button>
+    <SCRIPT SRC = "SCRIPT.JS"></SCRIPT>
+
+    <button type = "button" onclick="myfunction3()">EXTERNAL JS3</button>
+
+     <SCRIPT>
+        function myfunction3(){
+            alert("welcome to js3");
+        }
+
+        alert("welcome to the internal js in browser");
+    </SCRIPT>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>JAVA SCRIPT SCOPES</h1>
+    <P>THERE ARE THREE SCOPES GLOBAL SCOPE,FUNCTION SCOPE,BLOCK SCOPE.</P>
+    <script>
+
+        //1.global scope:
+
+        var globalscp = "I AM GLOBAL SCOPE";
+        console.log("global scope:",globalscp);
+
+        //1.1 global scope inside the function
+
+        function checkglobal(){
+            console.log(globalscp);
+        }
+        checkglobal();
+
+        //1.2 global scope inside the block
+
+        {
+            console.log(globalscp);
+        }
+
+        //2.function scope
+
+        function functionscope1(){
+            var functionscp = "I AM FUNCTION SCOPE";
+            console.log("function scope:",functionscp);
+        }
+        functionscope1();
+
+        //2.1 PRINT THE OUTSIDE OF FUNCTION SCOPE :
+
+        //console.log(functionscp); //IT'S SAYS ERROR : Uncaught ReferenceError: functionscp is not defined:
+                                  //WHY IT SAYS BECAUSE THE FUCTION SCOPE WRITE THE PRINT STATEMET ONLY INSIDE THE FUNCTION BLOCK:
+
+        //3.block scope let,const:
+
+        {
+            let blocklet = "I AM A BLOCK SCOPE (LET)";
+            const blockconst = "I AM A BLOCK SCOPE (CONST)";
+            console.log("block scope:",blocklet,blockconst);
+        }
+        
+        //3.1 PRINT THE OUTSIDE OF BLOCK SCOPE IN CONST VARIABLE:
+
+        // console.log("block scope:", blockconst);
+       // Error: Uncaught ReferenceError: blockconst is not defined
+
+       //3.2 PRINT THE OUTSIDE OF BLOCK SCOPE IN LET VARIABLE: 
+
+       // console.log("block scope:", blocklet);
+      // Error: Uncaught ReferenceError: blocklet is not defined
+    </script>
+</body>
+</html>
